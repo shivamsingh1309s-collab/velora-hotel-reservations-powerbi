@@ -22,7 +22,7 @@ I built this dashboard by following Chandoo's [Power BI Real-time Dashboard Mast
 
 ## Dashboard
 
-![Dashboard](dashboard.png)
+![Dashboard](dashboard.png.png)
 
 The report includes:
 - KPI cards: bookings, room nights, revenue, average room rate and cancellation %
